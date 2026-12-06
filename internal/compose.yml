@@ -34,10 +34,11 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock
       - arcane_data:/app/data
       - arcane_backups:/backups
-      - ../games/hytale:/app/data/projects/hytale
+      # Valhalla
       - ~/Workspace/homelab_services/valhalla:/app/data/projects/valhalla
-      - ../games/ts_traefik:/app/data/projects/ts_traefik
+      # Homelab - internal
       - ./:/app/data/projects/internal
+      - ../shared:/app/data/projects/internal/shared
     environment:
       - ARCANE_APP_URL=http://localhost:3552
       - ARCANE_DATABASE_URL=file:data/arcane.db?_pragma=journal_mode(WAL)&_pragma=busy_timeout(2500)&_txlock=immediate
