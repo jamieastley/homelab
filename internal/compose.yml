@@ -35,7 +35,7 @@ services:
       - arcane_data:/app/data
       - arcane_backups:/backups
       - ../games/hytale:/app/data/projects/hytale
-      - ../games/valheim:/app/data/projects/valheim
+      - ~/Workspace/homelab_services/valhalla:/app/data/projects/valhalla
       - ../games/ts_traefik:/app/data/projects/ts_traefik
       - ./:/app/data/projects/internal
     environment:
